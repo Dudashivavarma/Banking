@@ -1,0 +1,233 @@
+.view-account-page {
+  min-height: 100vh;
+  padding: 40px 24px;
+  background: #f3f6fc;
+  color: #172b4d;
+  font-family: Arial, sans-serif;
+}
+
+.view-account-container {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.back-dashboard-btn {
+  padding: 11px 18px;
+  border: 1px solid #d6dfed;
+  border-radius: 9px;
+  background: #ffffff;
+  color: #173d72;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.back-dashboard-btn:hover {
+  background: #e8effa;
+}
+
+.view-account-header {
+  margin: 32px 0 26px;
+}
+
+.view-account-eyebrow {
+  margin-bottom: 10px;
+  color: #5278ad;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.view-account-header h1 {
+  margin: 0 0 10px;
+  color: #142c50;
+  font-size: 32px;
+}
+
+.view-account-header > p:last-child {
+  color: #718096;
+  font-size: 15px;
+}
+
+.account-details-card {
+  overflow: hidden;
+  border: 1px solid #e0e7f1;
+  border-radius: 18px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(30, 55, 90, 0.07);
+}
+
+.account-details-top {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 28px;
+}
+
+.account-details-icon {
+  display: flex;
+  flex-shrink: 0;
+  width: 58px;
+  height: 58px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  background: #e9f0ff;
+  color: #2459a6;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.account-label {
+  margin: 0 0 7px;
+  color: #7a8799;
+  font-size: 13px;
+}
+
+.account-details-top h2 {
+  margin: 0;
+  color: #172b4d;
+  font-size: 23px;
+}
+
+.account-type-text {
+  margin: 7px 0 0;
+  color: #718096;
+  font-size: 14px;
+  text-transform: capitalize;
+}
+
+.account-status {
+  margin-left: auto;
+  padding: 7px 13px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.account-status-active {
+  background: #e4f8ed;
+  color: #16834a;
+}
+
+.account-status-other {
+  background: #fff0df;
+  color: #a65b12;
+}
+
+.account-balance-panel {
+  margin: 0 28px;
+  padding: 25px;
+  border-radius: 14px;
+  background: linear-gradient(120deg, #173b70, #285da0);
+  color: #ffffff;
+}
+
+.account-balance-panel p {
+  margin: 0 0 12px;
+  color: #d7e5ff;
+  font-size: 14px;
+}
+
+.account-balance-panel h2 {
+  margin: 0;
+  font-size: 32px;
+  overflow-wrap: anywhere;
+}
+
+.account-information {
+  padding: 28px;
+}
+
+.account-information h3 {
+  margin: 0 0 12px;
+  color: #1b3152;
+  font-size: 18px;
+}
+
+.account-information-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 17px 0;
+  border-bottom: 1px solid #edf0f5;
+  font-size: 14px;
+}
+
+.account-information-row:last-child {
+  border-bottom: none;
+}
+
+.account-information-row span {
+  color: #77849a;
+}
+
+.account-information-row strong {
+  color: #263d60;
+  text-align: right;
+  overflow-wrap: anywhere;
+}
+
+.account-message {
+  padding: 22px;
+  border-radius: 12px;
+  background: #ffffff;
+  color: #355276;
+}
+
+.account-error {
+  border: 1px solid #f0c7c7;
+  background: #fff1f1;
+  color: #b42318;
+}
+
+.view-account-footer {
+  margin-top: 32px;
+  color: #8a96a8;
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .view-account-page {
+    padding: 22px 14px;
+  }
+
+  .view-account-header h1 {
+    font-size: 26px;
+  }
+
+  .account-details-top {
+    flex-wrap: wrap;
+    gap: 14px;
+    padding: 20px;
+  }
+
+  .account-details-top h2 {
+    font-size: 19px;
+  }
+
+  .account-status {
+    margin-left: 0;
+  }
+
+  .account-balance-panel {
+    margin: 0 16px;
+    padding: 20px;
+  }
+
+  .account-balance-panel h2 {
+    font-size: 27px;
+  }
+
+  .account-information {
+    padding: 20px;
+  }
+
+  .account-information-row {
+    font-size: 13px;
+  }
+}
