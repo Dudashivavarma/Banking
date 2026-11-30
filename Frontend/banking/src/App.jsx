@@ -2,7 +2,7 @@
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import Login from "./login";
 import Dashboard from "./Dashboard";
-import CreateAccount from "./createaccount";
+import CreateAccount from "./CreateAccount";
 import Deposit from "./Deposit";
 import Withdraw from "./Withdraw";
 import Transfer from "./Transfer";
