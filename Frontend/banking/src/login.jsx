@@ -17,7 +17,7 @@ function Login() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/users/login/",
+       `${import.meta.env.VITE_API_BASE_URL}/users/login/`,
         {
           method: "POST",
           headers: {

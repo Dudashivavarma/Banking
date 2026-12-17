@@ -42,7 +42,7 @@ function Transfer() {
 
     try {
       const response = await fetch(
-        "http://127.0.0.1:8000/transaction/transfer/",
+       	`${import.meta.env.VITE_API_BASE_URL}/transaction/transfer/`,
         {
           method: "POST",
           headers: {
